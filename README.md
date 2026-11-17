@@ -1,5 +1,5 @@
 # Dungeon Escape
-
+[![CI](https://github.com/pendarnazeri4/dungeon-escape/actions/workflows/ci.yml/badge.svg)](https://github.com/pendarnazeri4/dungeon-escape/actions/workflows/ci.yml)
 A turn-based text adventure written in Python. You wake up in a dungeon with 20 named rooms.
 Fight monsters, earn coins, shop at the black market, defeat the boss and use his key to escape.
 
